@@ -1,5 +1,6 @@
 ## Miles Scriven-Davis
 
-What you are interested in learning
-What you are currently working on
-A hobby or interest
+I'm interested in learning effective coding practices.
+I'm currently working on learning effective coding practices.
+I am interested in learning effective coding practices.
+
