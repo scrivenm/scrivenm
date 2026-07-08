@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  margin: 0;
+  padding: 2rem;
+  background-color: #f7f9fc;
+  color: #1f2933;
+}
+
+main,
+header {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+section {
+  background-color: #ffffff;
+  padding: 1rem;
+  margin-top: 1rem;
+  border-radius: 12px;
+}
+
+a {
+  color: #1d4ed8;
+}
